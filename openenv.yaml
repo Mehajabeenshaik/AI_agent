@@ -1,0 +1,20 @@
+name: rl_ai_agent_support_triage
+version: 0.1.0
+description: >-
+  A real-world customer support triage environment for prioritization, routing, and PII redaction.
+entry_point: rl_ai_agent.env:SupportTriageEnv
+tags:
+  - openenv
+  - rl
+  - customer-support
+  - triage
+tasks:
+  - name: priority_triage_easy
+    difficulty: easy
+    objective: Assign the correct priority (low/medium/high) to each incoming ticket.
+  - name: department_routing_medium
+    difficulty: medium
+    objective: Route each ticket to the correct department (billing/tech_support/sales).
+  - name: privacy_redaction_hard
+    difficulty: hard
+    objective: Redact PII in each ticket body by replacing sensitive tokens with <REDACTED>.
