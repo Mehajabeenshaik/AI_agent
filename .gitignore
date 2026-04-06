@@ -1,0 +1,16 @@
+# Gitignore
+# Ignore these files and folders
+*.py[cod]
+__pycache__/
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+*.egg-info/
+*.egg
+.idea/
+*.log
